@@ -1,0 +1,108 @@
+Settings	sector	\Sector\Magadan-East.sct
+LastSession	connecttype	0
+LastSession	facility	6
+LastSession	rating	4
+LastSession	server	AUTOMATIC
+LastSession	tovatsim	1
+LastSession	range	600
+LastSession	proxyserver	localhost
+LastSession	simNavDatapublish	0
+Settings	AselKey	5111808
+Settings	FreqKey	3604480
+TeamSpeakVccs	Ts3DialogLeft	684
+TeamSpeakVccs	Ts3DialogTop	655
+TeamSpeakVccs	Ts3DialogRight	1586
+TeamSpeakVccs	Ts3DialogBottom	1231
+LastSession	atis_letter	66
+Settings	SettingsfileSIL	\Settings\InboundList.txt
+Settings	SettingsfileSEL	\Settings\ExitList.txt
+Settings	SettingsfileDEP	\Settings\DepartureList.txt
+Settings	SettingsfileARR	\Settings\ArrivalList.txt
+Settings	SettingsfileSYMBOLOGY	\Settings\Symbology.txt
+Settings	SettingsfileVOICE	\Settings\GroundToAirList.txt
+Settings	SettingsfilePROFILE	\Settings\LoginProfiles.txt
+Settings	SettingsfileTAGS	\Settings\TAG.txt
+Settings	SettingsfilePLUGINS	\Settings\Plugin.txt
+Settings	Settingsfile	\Settings\General.txt
+Settings	SettingsfileVCCS	\Settings\VCCS.txt
+Settings	airlines	\ICAO\ICAO_Airlines.txt
+Settings	airports	\NavData\ICAO_Airports.txt
+Settings	aircraft	\ICAO\ICAO_Aircraft.txt
+Settings	airways	\NavData\airway.txt
+Settings	alias	\Settings\alias.txt
+TeamSpeakVccs	Ts3G2GPtt	2686976
+TeamSpeakVccs	TsVccsMiniControlX	2354
+TeamSpeakVccs	TsVccsMiniControlY	196
+Plugins	Plugin0	\Plugins\Ground Radar Plugin\GRplugin.dll
+Plugins	Plugin0Display0	Ground Radar display
+Sounds	Sound0	\Sounds\handoff_request.wav
+Sounds	Sound1	\Sounds\handoff_accept.wav
+Sounds	Sound2	\Sounds\conflict_alert.wav
+Sounds	Sound3	\Sounds\radio_message.wav
+Sounds	Sound4	\Sounds\private_message.wav
+Sounds	Sound5	\Sounds\atc_message.wav
+Sounds	Sound6	\Sounds\broadcast_message.wav
+Sounds	Sound7	\Sounds\landline_request.wav
+Sounds	Sound8	\Sounds\supervisor_message.wav
+Sounds	Sound9	\Sounds\connected.wav
+Sounds	Sound10	\Sounds\disconnected.wav
+Sounds	Sound11	\Sounds\ongoing_request.wav
+Sounds	Sound12	\Sounds\ongoing_accepted.wav
+Sounds	Sound13	\Sounds\ongoing_refused.wav
+Sounds	Sound14	\Sounds\ongoing_manual.wav
+Sounds	Sound15	\Sounds\new_atis.wav
+Sounds	Sound16	\Sounds\handoff_refused.wav
+Sounds	Sound17	\Sounds\pointout.wav
+Sounds	Sound18	\Sounds\startup.wav
+LastSession	simdatapublish	0
+RecentFiles	Recent7	\ASR\UHPP_APP_34L.asr
+RecentFiles	Recent1	\ASR\UHMM_CTR.asr
+RecentFiles	Recent2	\ASR\UHMM_K2_CTR.asr
+RecentFiles	Recent3	\ASR\UHMM_APP_10.asr
+RecentFiles	Recent4	\ASR\UHMM_S_CTR.asr
+RecentFiles	Recent5	\ASR\UHMM_N1_CTR.asr
+Plugins	Plugin0Display1	Standard ES radar screen
+Plugins	Plugin1	\Plugins\vTools\vTools.dll
+Plugins	Plugin1Display0	vTools
+RecentFiles	Recent6	\ASR\UHMA_APP_01.asr
+RecentFiles	Recent8	\Magadan East.prf
+RecentFiles	Recent9	\ASR\UHMM_GND.asr
+RecentFiles	Recent10	\ASR\UHPP_GND.asr
+RecentFiles	Recent11	\ASR\UHPP_GND.asr
+Plugins	Plugin2	\Plugins\TopSky\TopSky.dll
+Plugins	Plugin2Display0	Standard ES radar screen
+TeamSpeakVccs	Ts3NickName	Your Name
+TeamSpeakVccs	Ts3G2APtt	2686976
+LastSession	atis2	Magadan-Control
+Sounds	OutputDevice	ƒËÌ‡ÏËÍË (Realtek High Definiti
+Settings	airportcoords	\NavData\icao.txt
+Settings	SettingsfileFP	\Settings\FPList.txt
+Settings	SettingsfileCONFLICT	\Settings\ConflictList.txt
+Settings	SettingsfilePILOTING	\Settings\PilotingList.txt
+Settings	SettingsfileORIGPLANE	\Settings\OriginPlaneList.txt
+Settings	SettingsfileSTUP	\Settings\StartupList.txt
+Settings	SettingsfileTAXIOUT	\Settings\TaxioutList.txt
+Settings	SettingsfileTAKEOFF	\Settings\TakeoffList.txt
+Settings	SettingsfileADCS	\Settings\ADCSectorList.txt
+Settings	SettingsfileTAXIIN	\Settings\TaxiinList.txt
+Settings	SettingsfileSCREEN	\Settings\Screen.txt
+LastSession	scenario	E:\Distr\vATC\Simulators\UHPP_APP Eazy.txt
+TeamSpeakVccs	PlaybackMode	Windows Audio Session
+TeamSpeakVccs	PlaybackDevice	–î–∏–Ω–∞–º–∏–∫–∏ (Realtek(R) Audio)
+TeamSpeakVccs	CaptureMode	Windows Audio Session
+TeamSpeakVccs	CaptureDevice	Mic in at rear panel (Pink) (Realtek(R) Audio)
+LastSession	atis_airport	UHMM
+Plugins	Plugin1Display1	Ground Radar display
+Plugins	Plugin1Display2	Standard ES radar screen
+LastSession	callsign	UHMM_CTR
+LastSession	realname	Konstantin Gordeev
+LastSession	certificate	944765
+LastSession	password	399283
+LastSession	atis4	Chart and info www.vatrus.info
+LastSession	atis_freq4	118000
+LastSession	atis_freq1	118000
+LastSession	atis_freq0	127400
+LastSession	atis_callsign0	UHMM_ATIS
+LastSession	atis_url0	https://vatis.ru/atis.php?c=D9A3A3D&arrp=$atisairportA&arr=$arrrwy($atisairportA)&dep=$deprwy($atisairportA)&info=$atiscodeA
+LastSession	atis_message0	MAGADAN ATIS INFORMATION D 1100Z EXPECT ILS APPROACH RUNWAY 10 DEPARTURE RUNWAY 10 TRANSITION LEVEL 100 APRON AND TAXIWAYS ARE SLIPPERY TAXI WITH CAUTION BIRD STRIKE HAZARD IN VICINITY OF AERODROME TAXIWAYS 1 2 CLOSED WIND 050 DEGREES 1 METRES PER SECOND VISIBILITY GREATER THAN 10 KILOMETRES CLOUDS SCATTERED 990 METRES TEMPERATURE MINUS 3 DEW POINT MINUS 4 QFE 993 OR 745 MILLIMETRES QNH 1013 ACKNOWLEDGE ATIS INFORMATION D
+LastSession	atis_letter0	68
